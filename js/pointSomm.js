@@ -5,6 +5,7 @@ function Sommet(index, coutTotal) {
 	this.suivant   = null;
 	this.visited   = false;
 	this.rotation = 0;
+	this.suivantOptimal = null; 
 
 	this.position = {
 		x : 0,
@@ -45,6 +46,9 @@ Sommet.prototype = {
 		painter.fillText(isFinite(this.coutTotal) ? this.coutTotal : "~", 0, -this.rayon - 4);
 	},
 
+	getSommet : function(){
+		return this.index
+	},
 	advance : function() {}
 	
 }

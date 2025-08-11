@@ -4,5 +4,11 @@
 	font-family:alex-brush;	
 }
 
+.container-fluid{
+	display: flex;
+	gap: 100px;
+	background-color: red;
+}
+
 
 

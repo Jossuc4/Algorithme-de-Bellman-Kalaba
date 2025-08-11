@@ -146,13 +146,19 @@ ViewManager.prototype = {
 				this.deleteItem(position);
 				break;
 			case "debut":
-				this.moteur.setDebut(this.getSommet(position));
-				this.refresh();
-			break;
+				var sommet = this.getSommet(position);
+				if (sommet != null) {
+					this.moteur.setDebut(sommet); // Passer l'objet, pas l'index
+					this.refresh();
+				}
+				break;
 			case "fin":
-				this.moteur.setFin(this.getSommet(position));
-				this.refresh();
-			break;
+				var sommet = this.getSommet(position);
+				if (sommet != null) {
+					this.moteur.setFin(sommet); // Passer l'objet, pas l'index
+					this.refresh();
+				}
+				break;
 		}
 	},
 
